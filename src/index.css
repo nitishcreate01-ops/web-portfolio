@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide scrollbar but keep functionality for a cleaner look */
+::-webkit-scrollbar {
+  display: none;
+}
